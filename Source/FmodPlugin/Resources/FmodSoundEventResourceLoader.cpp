@@ -30,7 +30,7 @@ static void BuildFriendlyTriggerName(plStringView sResourceId, plStringBuilder& 
   }
 }
 
-static void BuildFmodEventPath(plStringView sEventPathLike, plStringBuilder& out_sEventPath)
+static void BuildFmodEventPathFromResource(plStringView sEventPathLike, plStringBuilder& out_sEventPath)
 {
   out_sEventPath = sEventPathLike;
 
@@ -105,7 +105,7 @@ plResourceLoadData plFmodSoundEventResourceLoader::OpenDataStream(const plResour
       if (eventRes != FMOD_OK || pData->m_pEventDescription == nullptr)
       {
         plStringBuilder sNormalizedPath;
-        BuildFmodEventPath(sSubPath, sNormalizedPath);
+        BuildFmodEventPathFromResource(sSubPath, sNormalizedPath);
 
         eventRes = plFmod::GetSingleton()->GetStudioSystem()->getEvent(sNormalizedPath.GetData(), &pData->m_pEventDescription);
         if (eventRes != FMOD_OK || pData->m_pEventDescription == nullptr)
