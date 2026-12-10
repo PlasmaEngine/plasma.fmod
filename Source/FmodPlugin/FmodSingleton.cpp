@@ -390,9 +390,6 @@ void plFmod::DetectPlatform()
 #if PL_ENABLED(PL_PLATFORM_WINDOWS_DESKTOP)
   m_pData->m_sPlatform = "Desktop";
 
-#elif PL_ENABLED(PL_PLATFORM_WINDOWS_UWP)
-  m_pData->m_sPlatform = "Desktop"; /// \todo Need to detect mobile device mode
-
 #elif PL_ENABLED(PL_PLATFORM_LINUX)
   m_pData->m_sPlatform = "Desktop";
 
