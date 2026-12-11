@@ -232,5 +232,5 @@ void plFmodEventEmptyView::OnUiUpdate()
   m_Writer.Text(plRectFloat(16.0f, y + 30.0f, size.x - 32.0f, 18.0f), "This sound event has no properties", Muted(), FontSize, plUiTextHAlign::Center);
   m_Writer.Text(plRectFloat(16.0f, y + 52.0f, size.x - 32.0f, 18.0f), sLine, Dim(), FontSize - 2, plUiTextHAlign::Center);
 
-  m_Writer.Publish(GetSurface()->GetBlackboard(), s_sEmptyDrawing);
+  plUiPublishDrawList(GetSurface()->GetBlackboard(), s_sEmptyDrawing, m_Writer);
 }
