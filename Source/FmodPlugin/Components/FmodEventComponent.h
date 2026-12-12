@@ -17,7 +17,7 @@ private:
 class plPhysicsWorldModuleInterface;
 struct plMsgSetFloatParameter;
 
-class plFmodEventComponentManager : public plComponentManager<class plFmodEventComponent, plBlockStorageType::FreeList>
+class plFmodEventComponentManager : public plComponentManager<class plFmodEventComponent>
 {
 public:
   plFmodEventComponentManager(plWorld* pWorld);

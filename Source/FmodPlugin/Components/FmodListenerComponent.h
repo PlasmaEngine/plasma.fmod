@@ -2,7 +2,7 @@
 
 #include <FmodPlugin/Components/FmodComponent.h>
 
-class plFmodListenerComponentManager : public plComponentManager<class plFmodListenerComponent, plBlockStorageType::Compact>
+class plFmodListenerComponentManager : public plComponentManager<class plFmodListenerComponent>
 {
 public:
   plFmodListenerComponentManager(plWorld* pWorld);
